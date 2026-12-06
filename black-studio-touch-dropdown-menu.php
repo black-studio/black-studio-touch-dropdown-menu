@@ -15,7 +15,6 @@
  * License:           GPLv3
  * License URI:       http://www.gnu.org/licenses/gpl-3.0.txt
  * Text Domain:       black-studio-touch-dropdown-menu
- * Domain Path:       /languages
  */
 
 // If this file is called directly, abort.

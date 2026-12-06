@@ -1,10 +1,11 @@
 === Black Studio Touch Dropdown Menu ===
 Contributors: black-studio, marcochiesi, thedarkmist
-Donate link: https://www.blackstudio.it/en/wordpress-plugins/black-studio-touch-dropdown-menu/
-Tags: touch, touchscreen, mobile, menu, dropdown, drop-down, nav, navigation, ipad, iphone, android, click
+Tags: touch, mobile, menu, dropdown, navigation
 Requires at least: 3.0
-Tested up to: 6.0
+Tested up to: 7.2
 Stable tag: 1.0.2
+License: GPLv3
+License URI: http://www.gnu.org/licenses/gpl-3.0.txt
 
 Add support for navigation dropdown menus on mobile / touch devices.
 
@@ -15,14 +16,13 @@ Navigation dropdown menus are widely used, especially on sites with lots of page
 = Links =
 
 * [Black Studio web site](https://www.blackstudio.it/en/)
-* [Plugin's web page](https://www.blackstudio.it/en/wordpress-plugins/black-studio-touch-dropdown-menu/)
 * [Support forum](https://wordpress.org/support/plugin/black-studio-touch-dropdown-menu)
 * Follow us on [Twitter](https://twitter.com/blackstudioita), [Facebook](https://www.facebook.com/blackstudiocomunicazione), [LinkedIn](https://www.linkedin.com/company/black-studio) and [GitHub](https://github.com/black-studio)
 
 = Get involved =
 
 * Developers can contribute to the source code on our [GitHub repository](https://github.com/black-studio/black-studio-touch-dropdown-menu).
-* Users can contribute by leaving a 5 stars [review](https://wordpress.org/support/view/plugin-reviews/black-studio-touch-dropdown-menu#postform) or making a [donation](https://www.blackstudio.it/en/wordpress-plugins/black-studio-touch-dropdown-menu/).
+* Users can contribute by leaving a 5 stars [review](https://wordpress.org/support/view/plugin-reviews/black-studio-touch-dropdown-menu#postform).
 
 = Credits =
 
